@@ -1,0 +1,252 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  color: #1e293b;
+}
+
+.home-page {
+  min-height: 100vh;
+  padding: 50px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+}
+
+.home-page h1 {
+  color: #123b69;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.home-page p {
+  color: #526579;
+  font-size: 16px;
+  margin-bottom: 28px;
+}
+
+form {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.10);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fff;
+}
+
+textarea {
+  grid-column: 1 / -1;
+  min-height: 120px;
+  resize: vertical;
+}
+
+select {
+  grid-column: 1 / -1;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px #dbeafe;
+}
+
+form button {
+  grid-column: 1 / -1;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1d4ed8;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+form button:hover {
+  background: #1e40af;
+}
+
+.home-page form + p {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .home-page {
+    padding: 30px 14px;
+  }
+
+  .home-page h1 {
+    font-size: 25px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  input,
+  textarea,
+  select,
+  form button {
+    grid-column: 1 / -1;
+  }
+}
+/* Submitted Complaints */
+.complaint-card {
+  background: #ffff;
+  border-left: 5px solid #2563eb;
+  padding: 18px;
+  margin: 16px 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0.08);
+  text-align:left;
+}
+
+.complaint-card h3 {
+color: #374151;
+margin-bottom: 12px;
+}
+
+.complaint-card p {
+  color: #374151;
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+.complaint-card strong {
+  color: #111827;
+}
+
+/*Complaint Status */
+.status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.pedding {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.status.resolved {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.complaint-card.status.pending {
+  background-color: #fef3c7 important;
+  color:#92400e !important;
+  padding:6px 12px;
+  border-radius:  20px;
+  display: inline-block;
+  font-weight: bold;
+
+}
+
+.complaint-card.status.resolved{
+  background-color: #dcfce7 !important ;
+  color:#166537 !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  font-weight: bold;
+}
+
+.dashboard-cards {
+  display: flex;
+  justify-content: center;
+  gap:25px;
+  margin:30px auto;
+  flex-wrap:wrap;
+}
+
+.dashboard-card {
+  width:220px;
+  border-radius: 15px;
+  text-align: center;
+  background: white;
+  box-shadow: 0 4px 12px rgba(0,0,0.12);
+  transition: transform 0.3s;
+}
+
+.dashboard-card:hover{
+  transform: translateY(-5px);
+}
+
+.dashboard-card h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h2 {
+  font-size: 32px;
+}
+
+
+.total-card{
+  border-top:5px solid #3498db;
+}
+
+.pending-card {
+  border-top: 5px solid #f39c12;
+}
+
+.resolve-card{
+  border-top:5px solid #27ae60;
+}
+input,
+textarea,
+select {
+  color: #1e293b;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748b;
+  opacity: 1;
+}
+
+.dashboard-card h2 {
+  color: #1e293b;
+}
+.search-bar {
+  max-width: 650px;
+  display: block;
+  margin: 25px auto;
+  padding: 14px 18px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+  background: white;
+}
+
+.search-bar:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 3px #dbeafe;
+}
